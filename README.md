@@ -15,6 +15,8 @@ files it never got to see.
 npx skills add arm-pz/tune-skill --skill tune-skill
 ```
 
+Also on ClawHub: https://clawhub.ai/arm-pz/skills/tune-skill
+
 Or copy the `tune-skill/` folder into `~/.qoder/skills/` (Qoder) or `~/.claude/skills/` (Claude Code),
 then start a new session.
 
